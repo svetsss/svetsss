@@ -1,37 +1,23 @@
-# svetsss
+# Светлана Старинская
 
-Python-разработка, машинное обучение и алгоритмы. Здесь собраны прикладные проекты и учебные работы.
+Студентка ФИИТ в БФУ. Занимаюсь прикладным машинным обучением на Python — готовлю данные, сравниваю модели и собираю прототипы.
 
-## Основные проекты
+## Проекты
 
-| Проект | Описание |
-|---|---|
-| [recycling-bot](https://github.com/svetsss/recycling-bot) | Telegram-бот «Птичка» с классификатором вторсырья по фотографии |
-| [cancer_rnaseq_classifier](https://github.com/svetsss/cancer_rnaseq_classifier) | Классификация онкологических заболеваний по данным RNA-seq |
-| [hotdog-classification](https://github.com/svetsss/hotdog-classification) | Классификация изображений Hot Dog / Not Hot Dog |
+| Проект | Что внутри |
+| --- | --- |
+| [Классификация по данным RNA-Seq](https://github.com/svetsss/cancer_rnaseq_classifier) | Сравнение моделей для определения пяти типов опухолевой ткани по профилям экспрессии генов. [Ноутбук с экспериментами](https://github.com/svetsss/cancer_rnaseq_classifier/blob/main/notebooks/model_comparison_demo.ipynb) |
+| [«Птичка» — Telegram-бот о переработке](https://github.com/svetsss/recycling-bot) | Бот подсказывает, как сдавать вторсырьё, и различает пластик и металл по фото с помощью ResNet18. |
 
-## Обучение
+**Инструменты** · Python, pandas, scikit-learn, PyTorch, Jupyter, Streamlit
 
-### БФУ
+## Материалы для занятий
 
-- [bfu_asd](https://github.com/svetsss/bfu_asd) — алгоритмы и структуры данных;
-- [bfu_oop](https://github.com/svetsss/bfu_oop) — объектно-ориентированное программирование;
-- [bfu_dismath](https://github.com/svetsss/bfu_dismath) — индивидуальные работы по дискретной математике;
-- [bfu_dismath_lab4](https://github.com/svetsss/bfu_dismath_lab4) и [bfu_dismath_lab7](https://github.com/svetsss/bfu_dismath_lab7) — групповые работы;
-- [bfu_stm32_pm2026](https://github.com/svetsss/bfu_stm32_pm2026) — материалы по STM32, форк репозитория преподавателя.
+- [«Сириус»](https://github.com/svetsss/Sirius_Materials) — Jupyter-ноутбуки по математике для машинного обучения.
 
-### Сириус
+## Учебные работы
 
-- [Sirius_Materials](https://github.com/svetsss/Sirius_Materials) — математика и машинное обучение.
-
-### Яндекс Лицей
-
-- [yl_basics](https://github.com/svetsss/yl_basics) — основы Python;
-- [yl_flask](https://github.com/svetsss/yl_flask) — учебные задания по Flask;
-- [yl_web](https://github.com/svetsss/yl_web) — новостной веб-блог;
-- [yl_arkanoid](https://github.com/svetsss/yl_arkanoid) — игра Arkanoid на Pygame;
-- [yl_tg_bot](https://github.com/svetsss/yl_tg_bot) — Telegram-бот.
-
-## Технологии
-
-Python · PyTorch · Jupyter Notebook · Flask · Aiogram · SQLAlchemy · C
+- [Компьютерное зрение](https://github.com/svetsss/bfu_mori) — обработка изображений, свёрточные сети и эксперименты на MNIST и CIFAR-10.
+- [Дискретная математика](https://github.com/svetsss/bfu_dismath) — задачи на графы, потоки и паросочетания.
+- [Программирование STM32](https://github.com/svetsss/bfu_stm32_pm2026) — прошивки и проекты PICSimLab для GPIO, SPI и UART.
+- [Яндекс Лицей](https://github.com/svetsss/yandex-lyceum) — занятия по Python и проекты на Flask и Pygame.
